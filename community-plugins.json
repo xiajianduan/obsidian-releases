@@ -25394,5 +25394,12 @@
     "author": "codybontecou",
     "description": "This plugin has not been manually reviewed by Obsidian staff. Render Leaflet maps inline from iso.me exports. Supports JSON, CSV, Markdown, OwnTracks, Overland, and GPX formats with stats and duration-encoded markers.",
     "repo": "codybontecou/isome-maps"
+  },
+  {
+    "id": "pluto-hub",
+    "name": "Pluto Hub",
+    "author": "mzs",
+    "description": "A powerful Obsidian plugin that allows users to manage, edit, and run local code modules.",
+    "repo": "xiajianduan/obsidian-pluto-hub"
   }
 ]
